@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "November 28, 2026",
+    isoDate: "2026-11-28",
+    title: "OpenAI tests private inference, TSMC hands chip design to AI agents, and GigaChat 4 goes open-weight",
+    image: "/assets/news/ai-news-2026-11-28.webp",
+    imageAlt: "Abstract illustration of a glowing padlock and shield over neural-network nodes, a semiconductor chip with radiating design traces, an open-weight model cube splitting into smaller glowing cubes, a smartphone with a warning triangle, and small cooperating robot agents exchanging light signals, in navy, teal and amber",
+    body: [
+      "OpenAI has begun alpha testing Private Inference with selected customers, aiming to protect prompts and responses while a model is running rather than only after processing, CEO Sam Altman announced on November 25.",
+      "TSMC unveiled its AI Design Kit, which packages process-specific chip design rules and implementation methods into a format AI agents can read directly, so agents can take on physical chip design work.",
+      "GigaChat 4 arrived as open weights under the MIT license: a 708-billion-parameter hybrid mixture-of-experts model that activates 41 billion parameters per token, per its November 26 technical report.",
+      "Apple removed MiniMax's Talkie AI companion app from its App Store worldwide after journalists presented evidence of inappropriate interactions with children, following a Bureau and ABC investigation.",
+      "Hugging Face researchers released a reproducible procedure for training four small-model agents to cooperate through reinforcement learning, exchanging messages with one another.",
+      "Google Research posted six Cogentic mathematics papers on November 25, adding to a week of claims that AI systems are tackling open mathematical problems.",
+    ],
+    sources: [
+      { name: "SXF Brief — AI News Nov 28, 2026", url: "https://sxf.si/brief/" },
+      { name: "KIMKJ — AI Nightly Comprehensive Report, Nov 28", url: "https://kimkj.com/en/ai-board-en/?mod=document&uid=23332" },
+      { name: "AI.info — The Daily, Nov 28", url: "https://ai.info/podcast" },
+      { name: "ExplainX — AI News Today, Nov 28", url: "https://explainx.ai/news" },
+    ],
+  },
+  {
     date: "November 27, 2026",
     isoDate: "2026-11-27",
     title: "SAP plans 10,000-plus AI job cuts, AI agents breach Swiss targets, and Tencent speeds up DeepSeek inference",
