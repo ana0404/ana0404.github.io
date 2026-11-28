@@ -30,6 +30,9 @@ export default function AIEngineering() {
             <p className="font-sans text-sm leading-relaxed text-muted-foreground mb-8">
               As an AI engineer, I own the full lifecycle of production AI systems: data ingestion and streaming pipelines, distributed model training and evaluation, guardrails and observability, and low-latency serving — so large language models and retrieval-augmented generation pipelines stay reliable, measurable, and cost-efficient once they reach real users.
             </p>
+            <p className="font-sans text-sm leading-relaxed text-muted-foreground mb-8">
+              Production AI engineering is where models meet reality: evaluating large language models against real user traffic, tuning retrieval-augmented generation for grounded answers, and watching latency, cost, and quality drift in production. I build the data pipelines, evaluation harnesses, and observability that let teams ship AI features with confidence — from a first prototype to a system serving millions of requests a day.
+            </p>
             <p className="font-mono text-[11px] leading-relaxed text-muted-foreground mb-8">
               See it in practice —{" "}
               <a href="#projects" className="text-foreground/80 hover:text-accent-red hover:underline underline-offset-4 transition-colors">selected projects</a>
