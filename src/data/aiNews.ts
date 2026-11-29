@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "November 29, 2026",
+    isoDate: "2026-11-29",
+    title: "Character.AI chat-log sale challenged, UK demands Anthropic safety report, and a quantum gravity paper co-written with GPT-6 Astra",
+    image: "/assets/news/ai-news-2026-11-29.webp",
+    imageAlt: "Abstract illustration of a glowing chat bubble guarded by a small padlock and shield, a parliament building dissolving into neural-network nodes, a spiral of quantum-gravity equations and starlight orbiting a language-model core, a vast data-center complex rising from a construction site, and a globe wrapped in circuit traces with a checkpoint gate, in navy, teal and amber",
+    body: [
+      "Attorneys general from 42 states and territories moved to block the bankruptcy sale of Character.AI's chat logs, which cover more than 21 million US accounts — including over 2.1 million registered to minors — ahead of a December 1 auction.",
+      "A UK House of Commons committee demanded that Anthropic submit the unredacted METR safety evaluation report on its AI research acceleration by December 4, along with an explanation of the redactions.",
+      "Stanford physicist Venkatesa Chandrasekaran published a quantum gravity paper developed through roughly 400 million tokens exchanged with GPT-6 Astra; the preprint has already drawn counterarguments.",
+      "GS Group broke ground on November 28 on a 1.2-gigawatt, 15-trillion-won first phase of an AI data center in Donghae, South Korea, targeting commercial operation in 2029.",
+      "As the US AI chip export licensing regime took effect, billions of dollars in Southeast Asian data center loans stalled, with facilities serving ByteDance blocked first.",
+      "Google DeepMind's Humanity's First Exam, launched November 24, tests whether frontier language models reliably answer basic text and image questions instead of merely solving a hard problem once.",
+    ],
+    sources: [
+      { name: "KIMKJ — AI, Economy, and Global Conflict Daily Briefing, Nov 29", url: "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=23364" },
+      { name: "SXF Brief — AI News Nov 29, 2026", url: "https://sxf.si/brief/" },
+      { name: "join.dev — Today in AI, Nov 29", url: "https://join.dev/" },
+      { name: "NineZenith — AI Daily Brief Nov 29", url: "https://www.ninezenith.com/en/insights/daily-ai-20261129.html" },
+    ],
+  },
+  {
     date: "November 27, 2026",
     isoDate: "2026-11-27",
     title: "SAP plans 10,000-plus AI job cuts, AI agents breach Swiss targets, and Tencent speeds up DeepSeek inference",
