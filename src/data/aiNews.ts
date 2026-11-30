@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "November 30, 2026",
+    isoDate: "2026-11-30",
+    title: "Amodei delays Anthropic's next model, cryptographers form an AI review group, and Apple brings publisher news to Siri",
+    image: "/assets/news/ai-news-2026-11-30.webp",
+    imageAlt: "Abstract illustration of a glowing frontier AI model core with a pause symbol and clock, a circle of cryptographers shielding encrypted code blocks, a voice assistant orb surrounded by newspaper pages, AI-native document windows above a cloud, a semiconductor chip radiating light, and a telescope spotting a distant dwarf planet among the stars, in navy, teal and amber",
+    body: [
+      "Anthropic CEO Dario Amodei published part two of his \"Pacing the Frontier\" essay, delaying pretraining of the company's next frontier model by at least six weeks into January to improve model weight security and alignment, and calling on Congress to pass five AI laws.",
+      "Twenty-one prominent cryptographers formed the Cryptography Incident Review Group amid online rumors of AI-lab breakthroughs in cryptography, though no public evidence has confirmed a practical break.",
+      "Apple announced commercial partnerships with the AP, BBC, CNN, The Guardian, The Washington Post, Condé Nast and other publishers to integrate their reporting into Siri AI responses, with source attribution links.",
+      "AWS unveiled AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January and taking on Microsoft and Google in everyday office software.",
+      "Amazon plans to sell its Trainium AI chips directly to outside customers in late 2027, Bloomberg reported, moving the custom silicon beyond AWS for the first time.",
+      "Three amateur astronomers used Claude-written code on public Rubin Observatory data to flag a roughly 590 km candidate dwarf planet that a Rubin scientist says is probably real, though the IAU has not recognized it.",
+    ],
+    sources: [
+      { name: "ExplainX — AI News November 30, 2026", url: "https://explainx.ai/catch-up-on-ai/2026-11-30" },
+      { name: "KIMKJ — AI Night Comprehensive Report, Nov 30", url: "https://kimkj.com/en/ai-board-en/?mod=document&uid=23472" },
+      { name: "AI Weekly — AI News for November 30, 2026", url: "https://aiweekly.co/ai-news-today/edition/2026-11-30" },
+      { name: "Techmeme — Nov 30, 2026", url: "https://www.techmeme.com/261130/h1020" },
+    ],
+  },
+  {
     date: "November 29, 2026",
     isoDate: "2026-11-29",
     title: "Character.AI chat-log sale challenged, UK demands Anthropic safety report, and a quantum gravity paper co-written with GPT-6 Astra",
@@ -200,5 +221,5 @@ export const AI_NEWS_ENTRIES: AINewsEntry[] = [
       { name: "KIMKJ — Global AI News Weekly Briefing", url: "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=22641" },
       { name: "The Week in Tech — November 20, 2026", url: "https://myindustrynews.net/TenantSites/1bf91c5e-dbc9-4e91-a10c-d949ca1d094d/2026/11/7da998b8-a437-4adb-b184-66b94f606508.html" },
     ],
-  },
+  }
 ];

@@ -40,6 +40,12 @@ export default function Hero() {
             Translating complex datasets into scalable, intelligent systems. Specializing in machine learning infrastructure and rigorous analytical modeling at the intersection of logic and intuition.
           </p>
 
+          <nav aria-label="Explore the site" className="flex flex-wrap gap-x-6 gap-y-2 mb-8 font-sans text-sm">
+            <a href="#ai-engineering" className="text-foreground/80 hover:text-accent-red hover:underline underline-offset-4 transition-colors">AI engineering systems</a>
+            <a href="#ai-news" className="text-foreground/80 hover:text-accent-red hover:underline underline-offset-4 transition-colors">Today&apos;s AI news brief</a>
+            <a href="#projects" className="text-foreground/80 hover:text-accent-red hover:underline underline-offset-4 transition-colors">Selected projects</a>
+          </nav>
+
           <div className="flex gap-10 border-t border-border pt-6">
             <div>
               <p className="text-[10px] uppercase tracking-widest text-muted-foreground mb-1 font-sans">Current Node</p>
