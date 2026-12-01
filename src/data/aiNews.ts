@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 1, 2026",
+    isoDate: "2026-12-01",
+    title: "OpenAI countersues Apple, Google reverses its AI training opt-out, and 'slopaganda' is Oxford's word of the year",
+    image: "/assets/news/ai-news-2026-12-01.webp",
+    imageAlt: "Abstract illustration of a gavel and scales of justice facing a glowing smartphone, a search magnifier over a toggle switch and shield, an open dictionary page with a rising bar chart, glowing mathematical proof lattice lines and a quantum circuit, a semiconductor chip wrapped in a location pin and compliance seal, and a data-center campus skyline with a power grid, in navy, teal and amber",
+    body: [
+      "OpenAI countersued Apple, alleging trade secret theft and interference with its hardware suppliers, escalating the legal fight between the two companies.",
+      "Google reversed its AI training policy and will add a separate control letting users keep their Google search history while opting out of having it used for future generative AI training.",
+      "Oxford University Press named 'slopaganda' — a blend of AI slop and propaganda — its 2026 word of the year after usage jumped 1,300%.",
+      "Anthropic and OpenAI each published Lean-checked formal proofs of VP ≠ VNP, with an internal Claude model producing a roughly 70-page proof of superpolynomial circuit lower bounds, though neither result is peer reviewed yet.",
+      "Nvidia introduced new chip controls, including location-verification requirements for overseas GPU cloud providers and new executive roles focused on security and compliance, as CEO Jensen Huang faced a closed-door deposition before three US House committees.",
+      "Anthropic signed a letter of intent with GS Group to anchor a 2.4-gigawatt AI data center campus in Donghae, South Korea, and may take an equity stake in the development.",
+    ],
+    sources: [
+      { name: "The Neuron — Everything That Happened in AI Today, Dec 1", url: "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/" },
+      { name: "AI Weekly — AI News for December 1, 2026", url: "https://aiweekly.co/ai-news-today/edition/2026-12-01" },
+      { name: "KIMKJ — AI Daily Briefing 2026-12-01", url: "https://kimkj.com/en/ai-board-en/?mod=document&uid=23497" },
+      { name: "Medium — Weekly AI Newsletter, December 1, 2026", url: "https://medium.com/nlplanet/anthropic-and-openai-each-post-lean-checked-vp-vnp-proofs-weekly-ai-newsletter-december-1st-cf4678ba9048" },
+    ],
+  },
+  {
     date: "November 27, 2026",
     isoDate: "2026-11-27",
     title: "SAP plans 10,000-plus AI job cuts, AI agents breach Swiss targets, and Tencent speeds up DeepSeek inference",
