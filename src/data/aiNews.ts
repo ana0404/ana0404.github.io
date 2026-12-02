@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 2, 2026",
+    isoDate: "2026-12-02",
+    title: "Nvidia and SpaceX take AI to orbit, Google plans a Search agent, and OpenAI claims a matrix-math breakthrough",
+    image: "/assets/news/ai-news-2026-12-02.webp",
+    imageAlt: "Abstract illustration of a satellite with glowing GPU chips orbiting Earth above a lattice of matrix-math symbols, a search magnifier morphing into an AI agent orb, a gavel and shield over a circuit board, a stylized cancer cell with a DNA helix and microscope lens, and a semiconductor chip wrapped in a location pin, in navy, teal and amber",
+    body: [
+      "Nvidia and SpaceX unveiled Kyber Galaxy, an AI computing system for orbital data centers that packs 72 Rubin GPUs and 36 Vera CPUs into a compact, radiation-tolerant design, with the first launch planned for next year.",
+      "Google reportedly plans to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper, letting it shop or make calls on a user's behalf.",
+      "OpenAI published research claiming the mathematical exponent governing the efficiency of matrix multiplication is exactly 2.25, a fundamental result for the math behind AI training.",
+      "Apple added new allegations to its lawsuit against OpenAI, claiming the company stole at least 481 trade secrets, while separately naming the Associated Press and other publishers whose reporting will feed Siri AI answers.",
+      "Nvidia CEO Jensen Huang admitted under oath that some Nvidia chips had been diverted to China, reversing years of denials, according to Representative Gregory Meeks.",
+      "Google DeepMind released CellGemma, a new open model that predicts how human cells respond to drugs and genetic changes, helping researchers spot promising cancer treatments before lab testing.",
+    ],
+    sources: [
+      { name: "The Neuron — Everything That Happened in AI Today, Dec 2", url: "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/" },
+      { name: "AI Weekly — AI News for December 2, 2026", url: "https://aiweekly.co/ai-news-today/edition/2026-12-02" },
+      { name: "AI.info — The Daily, December 2, 2026", url: "https://AI.INFO/daily/2026-12-02" },
+      { name: "SXF Brief — AI News Dec 2, 2026", url: "https://sxf.si/brief/" },
+    ],
+  },
+  {
     date: "December 1, 2026",
     isoDate: "2026-12-01",
     title: "OpenAI countersues Apple, Google reverses its AI training opt-out, and 'slopaganda' is Oxford's word of the year",
