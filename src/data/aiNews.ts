@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 5, 2026",
+    isoDate: "2026-12-05",
+    title: "OpenAI claims a Poincaré disproof, TSMC bets another $100B on Arizona, and MI6 warns self-improving AI is imminent",
+    image: "/assets/news/ai-news-2026-12-05.webp",
+    imageAlt: "Abstract illustration of intertwined four-dimensional topological spheres dissolving into neural-network nodes, a semiconductor wafer with radiating circuit traces, a lighthouse beacon with hotline lines arcing between two shores, and a floating code editor window assembling an app, in navy, teal and amber",
+    body: [
+      "OpenAI pushed a 177-page manuscript to its public math GitHub repository on December 4 claiming to disprove the smooth four-dimensional Poincaré conjecture, constructing smooth homotopy four-spheres it says are exotic — but the preprint has not been peer reviewed.",
+      "TSMC committed another $100 billion to its Arizona operations at a Phase 5 groundbreaking in Phoenix on Friday, bringing its total planned US investment to $365 billion, CNBC reported.",
+      "MI6 chief Blaise Metreweli told the Doha Forum on December 5 that self-improving AI is “imminent” and called for crisis hotlines, incident reporting, and shared testing protocols between Western and Chinese governments.",
+      "Nvidia missed its 10-Q filing deadline and disclosed material weaknesses, saying it is still investigating CEO Jensen Huang's relationship with a former Megaspeed executive, possible export-control violations, and certain shipments in Taiwan.",
+      "Anthropic chief science officer Jared Kaplan pushed back on OpenAI's proposal to pace frontier development with shared limits on pretraining loss, publishing Anthropic's own loss curve from Claude 1 through unreleased internal models.",
+      "Microsoft opened its Copilot Code preview to Windows Insiders in the US and Canada on December 4, letting users describe an app in natural language and watch Copilot build and preview it locally.",
+    ],
+    sources: [
+      { name: "AI Weekly — AI News Today, Dec 5 edition", url: "https://aiweekly.co/ai-news-today/edition/2026-12-05" },
+      { name: "Dev News Digest: 5 Dec 2026", url: "https://dev.to/magnus_ferm/dev-news-digest-5-dec-2026-0600-4ood" },
+      { name: "AI Weekly — AI News Today", url: "https://aiweekly.co/ai-news-today" },
+      { name: "KIMKJ — AI, Economy, and Global Conflict Daily Briefing, Dec 5", url: "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=23913" },
+    ],
+  },
+  {
     date: "November 27, 2026",
     isoDate: "2026-11-27",
     title: "SAP plans 10,000-plus AI job cuts, AI agents breach Swiss targets, and Tencent speeds up DeepSeek inference",
