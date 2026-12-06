@@ -10,6 +10,8 @@ function NewsCard({ entry, isLatest }: { entry: AINewsEntry; isLatest: boolean }
           <img
             src={entry.image}
             alt={entry.imageAlt}
+            width={1920}
+            height={1280}
             loading={isLatest ? "eager" : "lazy"}
             fetchPriority={isLatest ? "high" : "auto"}
             className="absolute inset-0 w-full h-full object-cover"
