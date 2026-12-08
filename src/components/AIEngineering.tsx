@@ -33,6 +33,9 @@ export default function AIEngineering() {
             <p className="font-sans text-sm leading-relaxed text-muted-foreground mb-8">
               Production AI engineering is where models meet reality: evaluating large language models against real user traffic, tuning retrieval-augmented generation for grounded answers, and watching latency, cost, and quality drift in production. I build the data pipelines, evaluation harnesses, and observability that let teams ship AI features with confidence — from a first prototype to a system serving millions of requests a day.
             </p>
+            <p className="font-sans text-sm leading-relaxed text-muted-foreground mb-8">
+              Agent interoperability is becoming part of that lifecycle too: as AI agents move between products, the interfaces between them — shared context, skills, and evaluation harnesses — need the same rigor as the models themselves. I design AI systems so agents, tools, and data stay portable and testable, whether the workload is a single retrieval-augmented generation service or a fleet of agents working across an organization.
+            </p>
             <p className="font-mono text-[11px] leading-relaxed text-muted-foreground mb-8">
               See it in practice —{" "}
               <a href="#projects" className="text-foreground/80 hover:text-accent-red hover:underline underline-offset-4 transition-colors">selected projects</a>
