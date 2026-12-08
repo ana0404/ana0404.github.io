@@ -1,0 +1,79 @@
+/* AI News calendar + entry modal — Apple-style motion.
+   System font stack, spring easing, backdrop blur; respects
+   prefers-reduced-motion. Layout itself lives in Tailwind classes. */
+
+.ai-news-calendar {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "SF Pro Display", "Inter", system-ui, sans-serif;
+}
+
+/* Month grid slides in from the side the arrow points to. */
+@keyframes cal-slide-from-left {
+  from {
+    opacity: 0;
+    transform: translateX(-28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes cal-slide-from-right {
+  from {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.cal-slide-prev {
+  animation: cal-slide-from-left 0.38s cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+
+.cal-slide-next {
+  animation: cal-slide-from-right 0.38s cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+
+/* Modal: overlay fades, panel scales up from 0.96 with a spring. */
+@keyframes cal-overlay-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes cal-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.cal-overlay {
+  animation: cal-overlay-in 0.25s ease-out both;
+  backdrop-filter: blur(14px) saturate(1.4);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+}
+
+.cal-panel {
+  animation: cal-panel-in 0.4s cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cal-slide-prev,
+  .cal-slide-next,
+  .cal-overlay,
+  .cal-panel {
+    animation: none;
+  }
+}
