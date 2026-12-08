@@ -1,63 +1,5 @@
-import { AI_NEWS_ENTRIES, type AINewsEntry } from "../data/aiNews";
-import Reveal from "./ui/Reveal";
+import AINewsCalendar from "./AINewsCalendar";
 import WipeReveal from "./ui/WipeReveal";
-
-function NewsCard({ entry, isLatest }: { entry: AINewsEntry; isLatest: boolean }) {
-  return (
-    <article className="border border-border bg-card/50 overflow-hidden">
-      <div className="grid md:grid-cols-5 gap-0">
-        <div className="md:col-span-2 relative min-h-[220px]">
-          <img
-            src={entry.image}
-            alt={entry.imageAlt}
-            width={1920}
-            height={1280}
-            loading={isLatest ? "eager" : "lazy"}
-            fetchPriority={isLatest ? "high" : "auto"}
-            className="absolute inset-0 w-full h-full object-cover"
-          />
-        </div>
-        <div className="md:col-span-3 p-6 md:p-10 flex flex-col">
-          <time
-            dateTime={entry.isoDate}
-            className="font-mono text-xs tracking-[0.25em] text-accent-red uppercase"
-          >
-            {entry.date}
-          </time>
-          <h3 className="font-serif italic text-2xl sm:text-3xl md:text-4xl text-card-foreground tracking-tighter leading-tight mt-4 mb-6">
-            {entry.title}
-          </h3>
-          <div className="flex flex-col gap-4">
-            {entry.body.map((sentence, i) => (
-              <p key={i} className="font-sans text-sm md:text-base leading-relaxed text-muted-foreground">
-                {sentence}
-              </p>
-            ))}
-          </div>
-          <footer className="mt-8 pt-4 border-t border-border">
-            <p className="font-mono text-[10px] tracking-[0.2em] uppercase text-muted-foreground mb-2">
-              Sources
-            </p>
-            <ul className="flex flex-wrap gap-x-4 gap-y-1">
-              {entry.sources.map((source) => (
-                <li key={source.url}>
-                  <a
-                    href={source.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-mono text-[11px] text-foreground/70 hover:text-accent-red hover:underline underline-offset-4 transition-colors"
-                  >
-                    {source.name}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </footer>
-        </div>
-      </div>
-    </article>
-  );
-}
 
 export default function AINews() {
   return (
@@ -83,13 +25,7 @@ export default function AINews() {
           <a href="#contact" className="hover:text-accent-red hover:underline underline-offset-4 transition-colors">Work with Anamika →</a>
         </nav>
 
-        <div className="flex flex-col gap-10 mt-12">
-          {AI_NEWS_ENTRIES.map((entry, index) => (
-            <Reveal key={entry.isoDate}>
-              <NewsCard entry={entry} isLatest={index === 0} />
-            </Reveal>
-          ))}
-        </div>
+        <AINewsCalendar />
       </div>
     </section>
   );
