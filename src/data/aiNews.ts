@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 7, 2026",
+    isoDate: "2026-12-07",
+    title: "OpenAI claims a topology breakthrough, NSA weighs AI crypto curbs, and YouTube draws a line on AI music",
+    image: "/assets/news/ai-news-2026-12-07.webp",
+    imageAlt: "Abstract illustration of a translucent four-dimensional geometric shape of interlocking rings and spheres dissolving into proof symbols and neural-network nodes, a shield and padlock over encrypted data streams, a music note splitting into human and synthetic waveforms, and a small benchmark scoreboard with rising bars, in deep navy, teal, violet and warm amber",
+    body: [
+      "OpenAI says an internal reasoning model disproved the smooth four-dimensional generalized Poincaré conjecture, a topology problem open for more than a century, publishing six preprints with Lean 4 formal verification code.",
+      "The NSA is weighing restrictions on AI-powered cryptography research, and CNBC reports Google, OpenAI and Anthropic have all paused such work at the agency's request.",
+      "YouTube is cutting subscription payouts for music made entirely by AI and adding a tool that lets artists identify synthetic imitations of their singing voices and request removal.",
+      "Meta FAIR released Mini-Frontier-Lab, a 29-task open benchmark drawn from real AI research-lab work, on which the top coding agent cleared just 3.4%.",
+      "Apple is reportedly weighing an AI storefront for third-party agents, according to Bloomberg's Mark Gurman.",
+      "Google DeepMind published AI-generated formalizations of published mathematics research in Lean 4, with an initial reported count of 27,939, most attributed to Gemini 4.",
+    ],
+    sources: [
+      { name: "The Neuron — Everything That Happened in AI Today, December 7", url: "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/" },
+      { name: "AI Weekly — AI News Today, Dec 7 edition", url: "https://aiweekly.co/ai-news-today/edition/2026-12-07" },
+      { name: "Dev News Digest: 7 Dec 2026", url: "https://dev.to/magnus_ferm/dev-news-digest-7-dec-2026-0600-206d" },
+      { name: "KIMKJ — AI Daily Briefing 2026-12-07", url: "https://kimkj.com/en/ai-board-en/?mod=document&uid=24056" },
+    ],
+  },
+  {
     date: "December 6, 2026",
     isoDate: "2026-12-06",
     title: "OpenAI and Anthropic confirm AI-found cryptography flaws, Nvidia delays its filing, and Alibaba ships a 1M-token open model",

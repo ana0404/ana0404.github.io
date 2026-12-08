@@ -77,6 +77,11 @@ export default function AINews() {
           sources. Updated every day. For the systems behind the headlines, see{" "}
           <a href="#ai-engineering" className="text-foreground/80 hover:text-accent-red hover:underline underline-offset-4 transition-colors">how production AI is engineered</a>.
         </p>
+        <nav aria-label="Explore more of the site" className="flex flex-wrap gap-x-5 gap-y-2 mt-6 font-mono text-[11px] tracking-wide text-muted-foreground">
+          <a href="#projects" className="hover:text-accent-red hover:underline underline-offset-4 transition-colors">AI projects →</a>
+          <a href="#certifications" className="hover:text-accent-red hover:underline underline-offset-4 transition-colors">Certifications →</a>
+          <a href="#contact" className="hover:text-accent-red hover:underline underline-offset-4 transition-colors">Work with Anamika →</a>
+        </nav>
 
         <div className="flex flex-col gap-10 mt-12">
           {AI_NEWS_ENTRIES.map((entry, index) => (
