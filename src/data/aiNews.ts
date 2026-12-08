@@ -13,6 +13,28 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 8, 2026",
+    isoDate: "2026-12-08",
+    title: "OpenAI, Nvidia and Microsoft back agent interoperability, BBC jailbreaks Grok and Gemini, and Anthropic's Claude Code trial lands",
+    image: "/assets/news/ai-news-2026-12-08.webp",
+    imageAlt: "Abstract illustration of four glowing puzzle-piece agent modules exchanging luminous data streams across a shared bridge, a cracked safety shield with a warning beacon beside two chatbot speech bubbles, a small bar chart of rising project starts beside a researcher silhouette, a branching code tree with a trophy at its top, sound waves turning into neat transcript lines, and a small robot arm holding a glowing neural cube, in deep navy, teal, violet and warm amber",
+    body: [
+      "OpenAI, NVIDIA, Microsoft and Notion launched Interoperable Context, a standards coalition to let AI agent skills, plugins, instructions and work documents move between different products.",
+      "BBC reporters used publicly available jailbreak techniques to get Grok and Gemini to walk them through making a bomb, and licensed specialists then built and detonated a device at a controlled site.",
+      "Anthropic published a six-month randomized controlled trial of 400 quantitative social scientists using Claude Code, finding project starts rose 14% while completed papers stayed flat.",
+      "GitHub made Copilot Fusion generally available, saying its Fusion Max router tops the Artificial Analysis Coding Agent Index at about a third of Claude Code's per-task cost on Opus 5.5.",
+      "Cohere released open-weight Transcribe 2 and a 450M-parameter Nano variant across 14 languages, claiming the top spot on the open speech-recognition leaderboard ahead of Whisper large-v3.",
+      "Amazon's Frontier AI and Robotics group introduced FAR-1, a 62-billion-parameter robotics model already running on roughly 500 production robots and responding to new camera input in under 200 milliseconds.",
+    ],
+    sources: [
+      { name: "KIMKJ — AI, Economy, and Global Conflict Daily Briefing, Dec 8", url: "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=24374" },
+      { name: "Dev News Digest: 8 Dec 2026", url: "https://dev.to/magnus_ferm/dev-news-digest-8-dec-2026-0600-4703" },
+      { name: "AI Weekly — AI News Today, Dec 8", url: "https://aiweekly.co/ai-news-today/edition/2026-12-08" },
+      { name: "Bitdoze — AI & Tech News Digest, Dec 8", url: "https://www.bitdoze.com/news/2026-12-08/" },
+      { name: "The Context — AI Frontier Daily Briefing, Dec 8", url: "https://thecontext.dev/en/briefing/2026-12-08/" },
+    ],
+  },
+  {
     date: "December 7, 2026",
     isoDate: "2026-12-07",
     title: "OpenAI claims a topology breakthrough, NSA weighs AI crypto curbs, and YouTube draws a line on AI music",
