@@ -13,6 +13,28 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 6, 2026",
+    isoDate: "2026-12-06",
+    title: "OpenAI and Anthropic confirm AI-found cryptography flaws, Nvidia delays its filing, and Alibaba ships a 1M-token open model",
+    image: "/assets/news/ai-news-2026-12-06.webp",
+    imageAlt: "Abstract illustration of a glowing post-quantum cryptographic key made of lattice lines dissolving into neural-network nodes, a semiconductor chip with radiating speed lines beside a courthouse column, an open model cube unfolding into a long ribbon of tokens, and a small robot arm solving a geometric puzzle grid, in navy, teal and amber",
+    body: [
+      "Anthropic and OpenAI said on December 5 that researchers testing unreleased frontier models independently discovered mathematical weaknesses in some internet cryptographic systems, and both companies accelerated their internal transition to post-quantum cryptography to the first half of 2027 without publishing their methods or timelines.",
+      "Italy's National Cybersecurity Agency issued guidance on December 5 directing organizations to immediately inventory their encryption systems, assess vulnerabilities, and begin migration to post-quantum algorithms, citing the rapid progress of artificial intelligence in mathematical and cryptanalysis capabilities.",
+      "Nvidia delayed its quarterly report filing for the first time in 20 years after disclosing material weaknesses in its internal control over financial reporting, including failures by senior executives to disclose conflicts of interest.",
+      "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, an open-weight multimodal model with a 1-million-token context window that activates roughly 3.8 billion parameters per token, under the commercially permissive Apache 2.0 license.",
+      "The U.S. Court of Appeals for the Second Circuit vacated and remanded a lawsuit by news publishers alleging that OpenAI removed copyright management information from articles for model training, holding that unauthorized copying during text extraction alone establishes standing.",
+      "ARC Prize 2026 results showed four teams clearing 85% on the private ARC-AGI-2 set, with Fields Model winning at 91.25%, while Tufa Labs led the separate ARC-AGI-3 competition for interactive agents.",
+    ],
+    sources: [
+      { name: "DEV Community — Daily AI News Dec 6", url: "https://dev.to/trillioniar_s_14a3c313e14/daily-ai-news-dec-6-the-fine-print-arrived-after-the-warning-4ml3" },
+      { name: "AI Weekly — AI News Today, Dec 6", url: "https://aiweekly.co/ai-news-today" },
+      { name: "KIMKJ — AI Daily Briefing 2026-12-06", url: "https://kimkj.com/en/ai-board-en/?mod=document&uid=23971" },
+      { name: "SXF Brief — AI News Dec 6, 2026", url: "https://sxf.si/brief/" },
+      { name: "Bitdoze — AI & Tech News Digest, Dec 6", url: "https://www.bitdoze.com/news/2026-12-06/" },
+    ],
+  },
+  {
     date: "December 5, 2026",
     isoDate: "2026-12-05",
     title: "OpenAI claims a Poincaré disproof, TSMC bets another $100B on Arizona, and MI6 warns self-improving AI is imminent",
