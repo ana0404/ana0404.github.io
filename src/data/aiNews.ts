@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 3, 2026",
+    isoDate: "2026-12-03",
+    title: "Claude discovers new cryptography, AI blamed for 28% of November layoffs, and Google ships Gemini 4 Live",
+    image: "/assets/news/ai-news-2026-12-03.webp",
+    imageAlt: "Abstract illustration of a lattice of glowing cryptographic keys and post-quantum grid patterns dissolving into a courtroom gavel and scales, a real-time voice waveform morphing into a globe with translation arcs, a factory robot arm beside a rising layoff chart, and a small crash-test car wrapped in physics simulation curves, in navy, teal and amber",
+    body: [
+      "Anthropic published four lattice cryptography papers discovered by an internal Claude model on November 30, and experts assessed that post-quantum schemes such as ML-KEM and ML-DSA remain secure, while the NSA, ONCD and CISA jointly urged an immediate acceleration to post-quantum cryptography after disclosures from frontier AI companies.",
+      "AI was blamed for 28% of US job cuts in November, with Challenger, Gray & Christmas reporting 75,321 cuts announced in the month — up 71% from October — and AI cited as the reason for 20,992 of them, versus just 1,265 a year earlier.",
+      "Google launched Gemini 4 Live and Gemini 4 Live Translate, real-time voice models that cut time-to-first-audio to 0.39 seconds and score 79.6% on Tau Voice v2, priced at one-fifth of OpenAI's comparable real-time voice offering, with translation across more than 70 languages.",
+      "OpenAI reversed course and extended its model deal with the AI coding tool Cursor, continuing to supply its models including the GPT-6 family, and partnered with AWS to bring its GPT-6 Cyber model to Amazon Bedrock for approved cybersecurity customers.",
+      "Mistral unveiled Crashtral, a 1.5-billion-parameter model trained on 40,000 full vehicle crash simulations that processes numerical physics data instead of text tokens.",
+      "The US Court of Appeals for the Third Circuit denied a rehearing in the Thomson Reuters v. Ross Intelligence copyright case over AI training data, a dispute that could now reach the US Supreme Court for the first time.",
+    ],
+    sources: [
+      { name: "AI Weekly — AI News Today, Dec 3 edition", url: "https://aiweekly.co/ai-news-today" },
+      { name: "KIMKJ — AI Daily Briefing 2026-12-03", url: "https://kimkj.com/en/ai-board-en/?mod=document&uid=23691" },
+      { name: "Horizon — AI Briefing 2026-12-03", url: "https://horizon.alchemylab.sh/briefing/2026-12-03" },
+      { name: "Bitdoze — AI & Tech News Digest, December 3, 2026", url: "https://www.bitdoze.com/news/2026-12-03/" },
+    ],
+  },
+  {
     date: "December 2, 2026",
     isoDate: "2026-12-02",
     title: "Nvidia and SpaceX take AI to orbit, Google plans a Search agent, and OpenAI claims a matrix-math breakthrough",
