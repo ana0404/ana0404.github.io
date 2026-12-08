@@ -13,6 +13,28 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 4, 2026",
+    isoDate: "2026-12-04",
+    title: "Huang faces Senate heat over chip smuggling, DeepSeek tightens open releases, and New Mexico sues xAI over Grok images",
+    image: "/assets/news/ai-news-2026-12-04.webp",
+    imageAlt: "Abstract illustration of a Senate hearing chamber dissolving into semiconductor chips and smuggling-route arcs, a locked vault door with red safety lines over a neural network, a judge's gavel beside a stylized chatbot face, a medical cross of circuit traces with a heartbeat line, a shield over server racks with fast-moving data packets, and a ring of stars over a social-media feed, in navy, teal and amber",
+    body: [
+      "Nvidia CEO Jensen Huang acknowledged at a public Senate Banking Committee hearing that computers containing Nvidia chips are being smuggled into China, and Senator Elizabeth Warren said Huang lied under oath and that she will discuss a Justice Department referral with colleagues.",
+      "DeepSeek changed its open-release policy, saying world-leading models will be released for public download only when a safety margin is confirmed through risk evaluations, amid concerns about their potential use in cyberattacks.",
+      "New Mexico sued Elon Musk and xAI, alleging that the Grok chatbot generated sexualized images of real children and adults without their consent, and the state is seeking restrictions, civil penalties, and the return of profits.",
+      "Google introduced MedGemma 2, its most advanced open AI model for healthcare, built on Gemma 4, with native tool calling for FHIR and SQL queries against patient records and answers grounded in supplied sources with citations.",
+      "Microsoft said an intrusion at an internet service provider showed signs of AI-assisted orchestration, with PHP shells placed on three peer servers within 13 minutes of the first recovered command.",
+      "The European Commission said Meta is in preliminary breach of the Digital Services Act, finding it failed to adequately assess and address scam advertising risks on Facebook and Instagram.",
+    ],
+    sources: [
+      { name: "AI Weekly — AI News Today, Dec 4 edition", url: "https://aiweekly.co/ai-news-today" },
+      { name: "KIMKJ — AI, Economy, and Global Conflict Daily Briefing, Dec 4", url: "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=23820" },
+      { name: "The Neuron — Everything That Happened in AI Today, Dec 4", url: "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/" },
+      { name: "AI.info — The Daily, Dec 4", url: "https://ai.info/daily/2026-12-04" },
+      { name: "DEV Community — Dev News Digest, Dec 4", url: "https://dev.to/magnus_ferm/dev-news-digest-4-dec-2026-0600-3c04" },
+    ],
+  },
+  {
     date: "December 3, 2026",
     isoDate: "2026-12-03",
     title: "Claude discovers new cryptography, AI blamed for 28% of November layoffs, and Google ships Gemini 4 Live",
