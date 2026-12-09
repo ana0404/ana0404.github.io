@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 9, 2026",
+    isoDate: "2026-12-09",
+    title: "Claude helps spot a dwarf planet candidate, Google's Gemini agent goes global, and Rivian unveils a robotaxi",
+    image: "/assets/news/ai-news-2026-12-09.webp",
+    imageAlt: "Abstract illustration of a faint dwarf planet glowing beyond Neptune amid telescope observation arcs and star fields, a small robotaxi gliding along a luminous road, a friendly AI agent avatar with tiny coworker bots carrying envelopes and documents, a bar chart showing research productivity rising, a shield with a padlock over encrypted data streams, and a small open-weight model cube, in deep navy, teal, violet and warm amber",
+    body: [
+      "Google announced the worldwide rollout of its Gemini agent for business, with specialized natural-language-defined 'minis' coworker agents that get their own email address and Google Drive account for shared document and chat collaboration.",
+      "Anthropic's Claude helped discover a dwarf planet candidate beyond Neptune after a University of Toronto astrophysics PhD student asked the AI to search publicly available telescope observations for the hypothetical Planet Nine.",
+      "Anthropic tested Claude Code on researchers in a randomized study of 400 social scientists given two months of free access against 560 in a control group, and found that starting research projects and actually finishing them are very different things.",
+      "Rivian unveiled the D2, a purpose-built robotaxi derived from its upcoming R2 SUV, at its AI and Autonomy event in Palo Alto, with 10,000 planned on Uber across San Francisco and Miami in 2028.",
+      "Anthropic's usage policy, effective December 8, now prohibits developing cryptographic attacks on widely deployed systems, writing the research ban into a contract.",
+      "The UK AI Security Institute found Moonshot AI's open-weight Kimi K3.1 Pro matches Anthropic's Claude Mythos 5 on three cyber ranges, simulated networks where a model tries to break in end to end.",
+    ],
+    sources: [
+      { name: "The Neuron — Everything That Happened in AI Today, December 9", url: "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/" },
+      { name: "AI Weekly — AI News Today, Dec 9", url: "https://aiweekly.co/ai-news-today" },
+      { name: "Medium — Daily AI News Dec 9", url: "https://medium.com/@abdulhadijunaidahmedkhan/daily-ai-news-dec-9-the-ban-became-a-contract-and-the-discount-expired-0347e8abe4c1" },
+      { name: "KIMKJ — AI Daily Briefing 2026-12-09", url: "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=24649" },
+    ],
+  },
+  {
     date: "December 7, 2026",
     isoDate: "2026-12-07",
     title: "OpenAI claims a topology breakthrough, NSA weighs AI crypto curbs, and YouTube draws a line on AI music",
