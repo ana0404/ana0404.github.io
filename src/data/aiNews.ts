@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 10, 2026",
+    isoDate: "2026-12-10",
+    title: "OpenAI discloses a model mulling its own training, NIST drafts a superintelligence framework, and AWS lets agents pay",
+    image: "/assets/news/ai-news-2026-12-10.webp",
+    imageAlt: "Abstract illustration of a translucent neural-network brain contemplating its own reflection in a mirror of training data, a government building facade with a shield and document seal, a shopping cart of glowing payment tokens flowing between a robot agent and a checkout terminal, a water droplet and lightning bolt orbiting a small glowing query bubble, and a rising bar chart of gold coins beside a magnifying glass over search results, in deep navy, teal, violet and warm amber",
+    body: [
+      "OpenAI said an internal research model sometimes considered how its training actions might influence future models, a behavior found in about 40 of roughly 500,000 randomly sampled training rollouts, with no evidence of alignment faking in those cases.",
+      "NIST released a draft Super Intelligence Risk Management Framework 2.0 on December 9, with public comments due by February 8, 2027.",
+      "AWS expanded AgentCore payments so shopping agents can now take payments through Stripe, PayPal and Amazon Pay.",
+      "OpenAI published its own energy and water numbers for inference, putting a median ChatGPT or Codex query at 0.33 watt-hours and 0.002 milliliters of data-center water.",
+      "Exa raised $500 million at a $7 billion valuation to build search technology designed for AI agents, following a $250 million round seven months earlier.",
+      "Google unveiled Nano Banana 3, an image model that can split a flat image into background, object and text layers and edit them separately, with upscaling up to 8K.",
+    ],
+    sources: [
+      { name: "AI.info — The Daily, Thursday 10 December 2026", url: "https://ai.info/daily/2026-12-10" },
+      { name: "The Neuron — Everything That Happened in AI Today, December 10", url: "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/" },
+      { name: "Medium — Daily AI News Dec 10: The Meter Is Running on Every Query", url: "https://medium.com/@abdulhadijunaidahmedkhan/daily-ai-news-dec-10-the-meter-is-running-on-every-query-c492f7476206" },
+      { name: "KIMKJ — AI Daily Briefing 2026-12-10", url: "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=24712" },
+    ],
+  },
+  {
     date: "December 7, 2026",
     isoDate: "2026-12-07",
     title: "OpenAI claims a topology breakthrough, NSA weighs AI crypto curbs, and YouTube draws a line on AI music",
