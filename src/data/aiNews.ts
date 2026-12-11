@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 11, 2026",
+    isoDate: "2026-12-11",
+    title: "UK probes Meta over WhatsApp AI agents, Nvidia files its delayed report, and Congress moves on AI-agent liability",
+    image: "/assets/news/ai-news-2026-12-11.webp",
+    imageAlt: "Abstract illustration of a gavel and shield over a circuit-board world map, a semiconductor chip beside a courthouse column, a rising stock chart turning into a rocket, a protein ribbon folding into glowing molecular nodes, and a small robot arm assembling a gear, in deep navy, teal, violet and warm amber",
+    body: [
+      "The UK's Competition and Markets Authority is investigating whether Meta's restrictions on rival AI agents using WhatsApp breach competition law, and is considering temporary measures to protect rivals' access while the probe runs.",
+      "Nvidia filed its delayed quarterly report, disclosing federal and state investigations involving customers, export controls and CEO Jensen Huang, and said Huang will receive a base salary of just $1 through the end of fiscal year 2028.",
+      "Four Democratic lawmakers introduced the CLAIM Act, a bill that would make AI developers liable for harm caused by AI agents.",
+      "A bipartisan House bill, the TRACE Act, would require open-source platforms to register people uploading or downloading certain AI models developed by foreign adversaries.",
+      "Reuters reported that China's DeepSeek is pursuing a listing on Shanghai's STAR Market at a valuation of about $250 billion, nearly triple its October valuation.",
+      "Anthropic raised its assessment of catastrophic AI misalignment risk from “very low” to “low” in a December 10 update to its risk report, while Google DeepMind released more than 150 million AlphaFold Kinome predictions across six species.",
+    ],
+    sources: [
+      { name: "AI.info — The Daily, Friday 11 December 2026", url: "https://ai.info/daily/2026-12-11" },
+      { name: "KIMKJ — AI, Economy, and Global Conflict Daily Briefing, Dec 11", url: "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=24789" },
+      { name: "AI Weekly — AI News Today, Dec 11 edition", url: "https://aiweekly.co/ai-news-today/edition/2026-12-11" },
+      { name: "Today in AI — Top stories: Dec 11, 2026, 11 AM", url: "https://github.com/jaredec/todayinai/issues/126" },
+    ],
+  },
+  {
     date: "December 7, 2026",
     isoDate: "2026-12-07",
     title: "OpenAI claims a topology breakthrough, NSA weighs AI crypto curbs, and YouTube draws a line on AI music",
