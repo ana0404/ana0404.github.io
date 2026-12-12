@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 12, 2026",
+    isoDate: "2026-12-12",
+    title: "OpenAI ships GPT-6.3 Astra with a 24-hour mode, Anthropic raises its automated R&D risk rating, and TensorFlow moves to maintenance",
+    image: "/assets/news/ai-news-2026-12-12.webp",
+    imageAlt: "Abstract illustration of a glowing multimodal orb absorbing audio waveforms and video frames inside a 24-hour clock ring, a rising risk-gauge needle over a neural network, a semiconductor chip stack with radiating circuit traces, a shield over code repositories, and a fading framework cube dissolving into maintenance gears, in deep navy, teal, violet and warm amber",
+    body: [
+      "OpenAI launched GPT-6.3 Astra, its new flagship model with native audio and video input and a persistent mode in Codex and the Responses API that can keep working on one task for up to 24 hours, while tripling usage limits for Plus, Pro and Business users and making API serving 25% faster.",
+      "Anthropic now rates the catastrophic risk from automated AI research and development as uncertain rather than low, saying it could no longer confidently call the risk low, while its misalignment risk rating remains low despite an increase.",
+      "Huawei rotating chairman Eric Xu told suppliers the company shipped more than 1 million Ascend AI units in 2026, beating its own forecasts, and expects sales to grow tenfold over the next five years, Bloomberg reported.",
+      "GitHub is notifying enterprise customers that intruders copied roughly 4,300 of its private internal repositories in the May Nx-extension breach, about 500 more than first disclosed, SecurityWeek reported.",
+      "Google said TensorFlow 2.22, which adds Python 3.14 support, marks a shift for the framework to security fixes, critical bug fixes and dependency updates only.",
+      "Midjourney moved every account to its V9 image model as the default, adding a Thinking mode for complex prompts, a 4K upscaler, paragraph text rendering and an editing model that keeps faces consistent across scenes.",
+    ],
+    sources: [
+      { name: "AI Weekly — AI News December 12, 2026", url: "https://aiweekly.co/ai-news-today/edition/2026-12-12" },
+      { name: "AI.info — The Daily, Saturday 12 December 2026", url: "https://ai.info/daily/2026-12-12" },
+      { name: "Dev News Digest: 12 Dec 2026", url: "https://dev.to/magnus_ferm/dev-news-digest-12-dec-2026-0600-2eb9" },
+      { name: "KIMKJ — AI Daily Briefing 2026-12-12", url: "https://kimkj.com/en/ai-board-en/?mod=document&uid=24854" },
+    ],
+  },
+  {
     date: "December 7, 2026",
     isoDate: "2026-12-07",
     title: "OpenAI claims a topology breakthrough, NSA weighs AI crypto curbs, and YouTube draws a line on AI music",
