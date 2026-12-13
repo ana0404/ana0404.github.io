@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 13, 2026",
+    isoDate: "2026-12-13",
+    title: "Washington orders AI cyber defense, cryptographers push back on lab limits, and California prepares shutdown guidance",
+    image: "/assets/news/ai-news-2026-12-13.webp",
+    imageAlt: "Abstract illustration of a glowing shield over federal server racks with neural-network nodes patching cracks in a digital wall, a lattice of cryptographic keys beside an open letter, a red emergency-stop lever by a California coastline, a protein structure unfolding into a map of glowing nodes, and a diffusion cloud of tokens condensing into code, in deep navy, teal, violet and warm amber",
+    body: [
+      "President Trump signed a national security memorandum on Friday titled Strengthening American Cybersecurity in the Era of Super Intelligence, directing federal agencies to use AI to fix their own cyber weaknesses.",
+      "More than a hundred cryptography researchers signed an open letter asking OpenAI and Anthropic to roll back their new limits on AI-assisted cryptanalysis research.",
+      "Governor Gavin Newsom's December 11 executive order directs California agencies to prepare guidance for emergency shutdowns of dangerous AI models and metrics for self-improving AI.",
+      "OpenAI missed most of its November revenue targets as growth cooled sharply, with enterprise sales reported 42% short, the Wall Street Journal reported via TechCrunch.",
+      "Google DeepMind released AlphaFold Kinome, with more than 150 million predictions of which enzymes switch which proteins on and off, free for research.",
+      "Zyphra released ZAYA1.5-8B-Diffusion under the Apache 2.0 license, an open-weight diffusion model for coding and agent work with 8.8 billion total and 1.3 billion active parameters that it says scored 61.1% on SWE-bench Verified.",
+    ],
+    sources: [
+      { name: "AI.info — The Daily, Sunday 13 December 2026", url: "https://ai.info/daily/2026-12-13" },
+      { name: "AI Podium — AI News Top 10, 13 December 2026", url: "https://ai-podium.com/ai-news-top-10-13-december-2026/" },
+      { name: "BALCOM — AI News Briefing, December 13, 2026", url: "http://balcom.ai/news/briefing/2026-12-13/" },
+      { name: "KIMKJ — AI Daily Briefing, December 13, 2026", url: "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=24946" },
+    ],
+  },
+  {
     date: "December 7, 2026",
     isoDate: "2026-12-07",
     title: "OpenAI claims a topology breakthrough, NSA weighs AI crypto curbs, and YouTube draws a line on AI music",
