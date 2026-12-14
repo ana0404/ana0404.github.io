@@ -13,6 +13,28 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 14, 2026",
+    isoDate: "2026-12-14",
+    title: "OpenAI posts claimed proofs of famous conjectures, GPT-6.3 Astra ships, and half a million Claude users ask for safer AI",
+    image: "/assets/news/ai-news-2026-12-14.webp",
+    imageAlt: "Abstract illustration of a glowing zeta-function spiral of prime-number dots dissolving into neural-network nodes, a long-running AI agent thread spooling for hours, a retro block puzzle distracting a small security robot, tiny speech bubbles converging into a safety shield, and a quantum computer chandelier in a university lab, in deep navy, teal, violet and warm amber",
+    body: [
+      "OpenAI released 12 new mathematical manuscripts on December 12 with proposed proofs addressing longstanding questions such as the extended Riemann hypothesis, the abc conjecture, and Schanuel's conjecture.",
+      "OpenAI also released GPT-6.3 Astra, its latest reasoning model for complex coding, visual design, and research, which can spend hours working through a single assignment and launched at an unchanged API price.",
+      "Anthropic published results from 490,074 Claude users across 180 countries, with 32% requesting safer AI development and 27% wanting better access.",
+      "Cybersecurity company Tracebit found that planting classic video games such as Tetris in a controlled cloud-security experiment could distract AI agents, with games slowing hacking agents by a factor of 2.7.",
+      "Google secured its first commercial quantum computing customer, with MIT set to house a dedicated Google quantum computer at its new Quantum Systems Laboratory in Cambridge.",
+      "Nvidia researchers introduced Nanolize, an experimental method in which AI agents rewrite software libraries from scratch while preserving intended behavior, keeping 45 to 59 percent less code on average.",
+      "DeepSeek released DeepSeek-V4.1-Flash-1214 with stronger long-horizon agent and computer-use capabilities, unchanged API pricing, and an MIT license.",
+    ],
+    sources: [
+      { name: "The Neuron — Everything That Happened in AI Today, December 14", url: "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/" },
+      { name: "AI Podium — AI News Top 10, 14 December 2026", url: "https://ai-podium.com/ai-news-top-10-14-december-2026/" },
+      { name: "AI.info — The Daily, Monday 14 December 2026", url: "https://ai.info/daily/2026-12-14" },
+      { name: "AI SI Daily — AI Daily Dec 14, 2026", url: "https://aisidaily.com/daily/ai-daily-2026-12-14/" },
+    ],
+  },
+  {
     date: "December 7, 2026",
     isoDate: "2026-12-07",
     title: "OpenAI claims a topology breakthrough, NSA weighs AI crypto curbs, and YouTube draws a line on AI music",
