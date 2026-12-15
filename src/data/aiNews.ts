@@ -13,6 +13,28 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 15, 2026",
+    isoDate: "2026-12-15",
+    title: "OpenAI's Skydive drives your Mac by voice, Google ships a free Gemini Agent, and Nvidia halts China chip shipments",
+    image: "/assets/news/ai-news-2026-12-15.webp",
+    imageAlt: "Abstract illustration of a glowing voice waveform steering a translucent cursor across a floating desktop window, a spherical AI agent orb with orbiting conversation rings, a semiconductor chip behind a paused shipping-route arc, a messaging bubble opening its gate to smaller rival agent orbs, and a shield over a government building silhouette, in deep navy, teal, violet and warm amber",
+    body: [
+      "OpenAI launched Skydive, a voice-first computer-control interface for ChatGPT on macOS that watches the screen continuously and clicks and types on command, which OpenAI says is far faster than its previous screenshot-based computer use.",
+      "Google is rolling out a free Gemini Agent in the Gemini app to eligible users in the United States, Canada, Australia and South Korea, built around one continuous conversation mixing text and live speech.",
+      "Nvidia halted shipments of four export-compliant AI chips to China and cancelled RTX Pro 5500 rack systems, putting orders from ByteDance, Alibaba and Tencent worth more than $35 billion at risk, Reuters reported, with no reason or duration given.",
+      "The UK's Competition and Markets Authority ordered Meta to let rival AI agents operate on WhatsApp while its antitrust probe continues, after Meta denied competing chatbots access while its own assistant kept free rein.",
+      "NASA, the Department of Energy and the Patent Office were among roughly 80 federal, state and local government victims of a wave of AI-assisted hacks exploiting a recently disclosed weakness in Microsoft's Internet Information Services software, according to data reviewed by Reuters.",
+      "At the G20 summit in Miami, Finnish president Alexander Stubb warned he expects an AI catastrophe within six months, whether from cyberattacks, rogue agents or unbridled frontier models, even as leaders pressed for AI rules.",
+    ],
+    sources: [
+      { name: "Jadid — Tuesday, December 15, 2026", url: "https://jadid.dev/digests/ai-news-2026-12-15/" },
+      { name: "AI.info — The Daily, Tuesday 15 December 2026", url: "https://ai.info/daily/2026-12-15" },
+      { name: "AI Podium — AI News Top 10, 15 December 2026", url: "https://ai-podium.com/ai-news-top-10-15-december-2026/" },
+      { name: "ExplainX — AI News December 15, 2026", url: "https://explainx.ai/catch-up-on-ai/2026-12-15" },
+      { name: "BALCOM — AI News Briefing, December 15, 2026", url: "https://balcom.ai/news/briefing/2026-12-15/" },
+    ],
+  },
+  {
     date: "December 7, 2026",
     isoDate: "2026-12-07",
     title: "OpenAI claims a topology breakthrough, NSA weighs AI crypto curbs, and YouTube draws a line on AI music",
