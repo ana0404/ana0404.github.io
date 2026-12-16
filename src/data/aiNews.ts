@@ -13,6 +13,28 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 16, 2026",
+    isoDate: "2026-12-16",
+    title: "State attorneys general sue to halt frontier training, Anthropic counts 43,000 internal agents, and OpenAI claims Beal's Conjecture",
+    image: "/assets/news/ai-news-2026-12-16.webp",
+    imageAlt: "Abstract algorithmic art of courthouse columns and balanced scales facing a glowing frontier neural network behind a translucent safety shield, thousands of luminous agent nodes swarming in teams around a small cluster of human silhouettes, a mathematical equation dissolving into proof-check marks, a morphing digital key probing a server wall, and two decision-routing dials choosing between branching paths, in deep navy, teal, violet and warm amber",
+    body: [
+      "Four state attorneys general sued Anthropic, OpenAI, Meta, SpaceX, Alphabet and four Chinese labs, seeking independent safety oversight and a preliminary injunction against training or releasing frontier models until the companies show they are safe.",
+      "Anthropic said about 43,000 agents were running simultaneously on its most-used internal platform in October, compared with roughly 5,300 human employees, with about three quarters of the agents working in teams of at least ten.",
+      "OpenAI claimed a proof of Beal's Conjecture, an unsolved problem proposed in 1993 with a $1 million prize, and MIT's Andrew Sutherland reported that its Lean proof passes all his checks, though the paper itself still awaits review.",
+      "OpenAI demonstrated GPT-6 Cyber adapting an exploit to live memory state, generating a customized payload against an NGINX HTTP/2 vulnerability and reaching code execution in every run on a loaded test server where a fixed exploit stopped.",
+      "Google released Gemini Decision 2 and Nvidia released the open-weight Nemotron 3.5 Decision, an 8-billion-parameter model, as compact decision models for agent routing, classification and other bounded choices became a product category.",
+      "Anthropic, OpenAI and Meta exposed and disrupted a deceptive Russian recruitment operation run through a Moscow software-company front by a team of at least 52 people.",
+    ],
+    sources: [
+      { name: "Jadid — Wednesday, December 16, 2026", url: "https://jadid.dev/digests/ai-news-2026-12-16/" },
+      { name: "The Neuron — Everything That Happened in AI Today, December 16", url: "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/" },
+      { name: "AI Nextia — AI News Dec. 16: Agent Teams & Adaptive Exploits", url: "https://www.ainextia.com/insights/ai-news-2026-12-16-agent-teams-adaptive-exploits-biomedical-memory/" },
+      { name: "Thinx-Tank — AI News Briefing: December 16, 2026", url: "https://blog.thinxai.net/posts/ai-news-briefing-2026-12-16/" },
+      { name: "Calathea — Daily AI Roundups, 16 Dec 2026", url: "https://calathea.ai/reads/2026-12-16/" },
+    ],
+  },
+  {
     date: "December 7, 2026",
     isoDate: "2026-12-07",
     title: "OpenAI claims a topology breakthrough, NSA weighs AI crypto curbs, and YouTube draws a line on AI music",
