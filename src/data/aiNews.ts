@@ -13,6 +13,28 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 17, 2026",
+    isoDate: "2026-12-17",
+    title: "Google's Gemini Titanium hunts zero-days, Anthropic finds no clear AI jobs hit, and Meta ships Muse Video 2",
+    image: "/assets/news/ai-news-2026-12-17.webp",
+    imageAlt: "Abstract illustration of a translucent titanium shield of interlocking facets scanning a browser window and revealing glowing vulnerability nodes, overlapping voice waveforms, a film strip assembling short video scenes, and research-agent nodes checking each other's source lines, in deep navy, teal, violet and warm amber",
+    body: [
+      "Google introduced Gemini Titanium, a restricted cybersecurity model for finding software weaknesses, developing fixes, and simulating attacks so defenders can test their protections.",
+      "Google says its Chrome team found 140 previously unknown Chromium vulnerabilities with Titanium, and five outside researchers and groups reported more than 100 previously unknown vulnerabilities after 48 hours with the model.",
+      "Anthropic's new jobs analysis found no clear effect of AI exposure on overall unemployment or pay so far, though productivity has risen over 20% in highly exposed industries since late 2022 versus 3% elsewhere — a gap researchers caution AI cannot fully explain.",
+      "Google will let schools keep Search while disabling its AI features, reversing its November position, with school controls arriving in the coming months and similar parent options through Family Link.",
+      "OpenAI said website blocking of its ChatGPT agents fell by more than half across the top 1,000 websites over a few weeks in November, though Amazon, eBay, and United Airlines still bar third-party agents.",
+      "Meta's Muse Video 2 creates clips up to 30 seconds long with synchronized audio and assembles multiple scenes for longer stories, alongside Muse Image 2 for image creation and editing.",
+      "Perplexity's Hydra 1 Flash trains research agents to divide work and check one another's sources, with model weights and agent-coordination software available.",
+    ],
+    sources: [
+      { name: "The Neuron — Everything That Happened in AI Today, December 17", url: "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/" },
+      { name: "AI Daily Digest — 2026-12-17", url: "https://github.com/diclogic/ai-daily-digest/issues/246" },
+      { name: "The AI Wire — Daily AI Brief, December 17, 2026", url: "https://wire.rundatarun.io/briefs/2026-12-17" },
+      { name: "ExplainX — AI News December 17, 2026", url: "https://explainx.ai/catch-up-on-ai/2026-12-17" },
+    ],
+  },
+  {
     date: "December 7, 2026",
     isoDate: "2026-12-07",
     title: "OpenAI claims a topology breakthrough, NSA weighs AI crypto curbs, and YouTube draws a line on AI music",
