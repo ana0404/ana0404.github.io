@@ -13,6 +13,28 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 19, 2026",
+    isoDate: "2026-12-19",
+    title: "Anthropic will block pretraining help in its next Opus, Google ships cheaper Gemini Helium, and DeepMind's interpretability chief quits",
+    image: "/assets/news/ai-news-2026-12-19.webp",
+    imageAlt: "Abstract illustration of a glowing neural-network core behind a translucent shield gate closing over streams of training-data tokens, a circuit-trace helium balloon rising beside it, a small open cube of light running on a single desktop graphics card, a lone researcher walking from a glass laboratory tower toward a lighthouse, a customs barrier over semiconductor chips, and interlocking voice and video waveforms, in deep navy, teal, violet and warm amber",
+    body: [
+      "Anthropic said its next Opus model will block assistance with LLM pretraining research — covering data, tokenizers, model architectures, optimizers and scaling at all model sizes — with a visible fallback to an older Claude in consumer products and an application route for API customers.",
+      "Google released Gemini Helium on December 18 as a lower-cost frontier model with a one-million-token context window, priced at $1.50 per million input tokens and $7.50 per million output tokens, and says it is generally available through Gemini, AI Studio and Antigravity.",
+      "Meta released Muse Glimmer 1.5, a 30-billion-parameter multimodal model under the Apache 2.0 license that runs locally on a single consumer GPU or a compatible Mac.",
+      "Neel Nanda, who led Google DeepMind's mechanistic-interpretability team, resigned and joined the evaluation nonprofit METR, warning of an \u201cAI Chernobyl\u201d and calling for slower frontier development.",
+      "The US Commerce Department added 47 entities across 12 destinations to its export blacklist, most tied to advanced computing, in a rule that took effect December 18 and requires licenses for items subject to US export rules.",
+      "OpenAI made GPT-Live-1.2 the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT, adding full-duplex live video and screen sharing.",
+    ],
+    sources: [
+      { name: "ExplainX — AI News December 19, 2026: 9 Stories Explained", url: "https://explainx.ai/catch-up-on-ai/2026-12-19" },
+      { name: "AI.info — The Daily, Saturday 19 December 2026", url: "https://ai.info/daily/2026-12-19" },
+      { name: "Jadid — Saturday, December 19, 2026", url: "https://jadid.dev/digests/ai-news-2026-12-19/" },
+      { name: "AI Nextia — AI News Dec. 19: Verified Proofs & Oversight Gaps", url: "https://ainextia.com/insights/ai-news-2026-12-19-verified-math-proofs-human-oversight-model-safeguards/" },
+      { name: "Medium — AI News Today, Dec 19: Faster Models, Thinner Proof", url: "https://medium.com/@abdulhadijunaidahmedkhan/todays-storylines-d2fb1e784f70" },
+    ],
+  },
+  {
     date: "December 7, 2026",
     isoDate: "2026-12-07",
     title: "OpenAI claims a topology breakthrough, NSA weighs AI crypto curbs, and YouTube draws a line on AI music",
