@@ -125,6 +125,8 @@ function EntryModal({
             alt={entry.imageAlt}
             width={1920}
             height={1280}
+            loading="lazy"
+            decoding="async"
             className="w-full aspect-[3/2] object-cover sm:rounded-t-[20px]"
           />
         </div>
