@@ -13,6 +13,28 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 20, 2026",
+    isoDate: "2026-12-20",
+    title: "FTC and DOJ put AI acquihires on notice, NVIDIA ships Cascade-3, and OpenAI claims a BSD rank proof",
+    image: "/assets/news/ai-news-2026-12-20.webp",
+    imageAlt: "Abstract illustration of a revolving glass door held by a golden wedge beside a courthouse colonnade dissolving into circuit traces, a cascade of glowing code tokens over a GPU chip lattice, a vast constellation sphere with a long context ribbon, an elliptic curve in chalk-light over a grid, a rust-orange crystal with proof threads descending to machine-code bedrock, and a coding agent decision tree outrunning a notebook, in deep navy, teal, violet and warm amber",
+    body: [
+      "The FTC and Justice Department said in a joint policy statement issued December 17 that companies acquiring a firm's technology and key employees without buying the business — so-called reverse acquihires — may still have to notify US antitrust authorities before completing the deal, with qualifying asset acquisitions reportable under the Hart-Scott-Rodino Act.",
+      "NVIDIA published Nemotron-Labs Cascade-3 on Hugging Face, an open mixture-of-experts model of about 30 billion parameters with roughly 3 billion activated, aimed at agentic coding and described with a single-GPU serving setup.",
+      "Prime Intellect released INTELLECT-4, a model with 284 billion total parameters and a one-million-token context window.",
+      "OpenAI published a model-generated preprint with a Lean formalization claiming the rank theorem of the Birch-Swinnerton-Dyer conjecture for every elliptic curve over the rationals — narrower than the full conjecture, labeled raw research data, and left for the mathematics community to review.",
+      "Anthropic released Rattle as a research preview, a Rust-inspired language where developers or their AI models write specifications and proofs beside the code and the AnTT system checks those proofs down to machine code, though it is not production-ready and has had no security audit.",
+      "An internal OpenAI study found Codex made 16 times as many research design decisions in November as in April, mentioned just under half of its more important decisions in closing messages, and researchers quizzed on their own sessions answered key-decision questions correctly 51% of the time.",
+      "OpenAI brought Skydive, its voice-controlled computer-use mode, to the ChatGPT desktop app for Windows after macOS.",
+    ],
+    sources: [
+      { name: "AI.info — The Daily, Sunday 20 December 2026", url: "https://ai.info/daily/2026-12-20" },
+      { name: "AI Podium — AI News Top 10, 20 December 2026", url: "https://ai-podium.com/ai-news-top-10-20-december-2026/" },
+      { name: "AI Morning Brief — AI news, Sunday, 20 December 2026", url: "https://www.aimorningbrief.dev/brief/2026-12-20" },
+      { name: "AI News Daily Pass — Sun Dec 20, 2026", url: "https://github.com/bert-q-matheson/ai-feed/issues/1" },
+    ],
+  },
+  {
     date: "December 19, 2026",
     isoDate: "2026-12-19",
     title: "Anthropic will block pretraining help in its next Opus, Google ships cheaper Gemini Helium, and DeepMind's interpretability chief quits",
