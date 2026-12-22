@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 22, 2026",
+    isoDate: "2026-12-22",
+    title: "Anthropic ships Claude Opus 5.6 with research guardrails, OpenAI's GPT-Ada designs a CPU, and the House passes chip export controls 331-0",
+    image: "/assets/news/ai-news-2026-12-22.webp",
+    imageAlt: "Abstract algorithmic art of a glowing neural-network core behind a translucent shield gate closing over streams of training-data tokens, a luminous microprocessor chip whose circuit traces are drawn by branching neural pathways, a capitol dome behind a customs barrier over semiconductor chips, a shield patching cracks in glowing binary-like blocks, a stolen golden key dissolving into automated agent nodes probing a cloud window, and an open model-platform cube under a magnifying lens, in deep navy, teal, violet and warm amber",
+    body: [
+      "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21 at unchanged per-token prices, with Sonnet 5.6 becoming the free-plan default and stricter safeguards that can redirect cyber, biology, cryptography and LLM pretraining requests to earlier models.",
+      "OpenAI introduced GPT-Ada, a reinforcement-learning reasoning model it says designed a Linux-booting 64-bit RISC-V processor from a specification, offered only by invitation through its Voyager program amid reports of nine-figure deals for access to unreleased frontier models.",
+      "The US House passed the AI chip export package 331-0 and sent it to President Trump, with location-verification safeguards on exported chips and stronger congressional oversight of Commerce Department export decisions.",
+      "OpenAI also released GPT-6.2 Cyber for vetted Daybreak Red defenders, a security model that finds and patches vulnerabilities in compiled software and firmware without source code, with guardrails relaxed for security professionals.",
+      "Microsoft linked abuse of stolen Ivanti integration credentials to the AI-assisted Storm-3429 campaign, and Ivanti took its cloud ITSM service offline while urging customers to rotate secrets, with no evidence of a zero-day.",
+      "Four Democratic senators asked the Justice Department to review Nvidia's planned $12.93 billion takeover of Hugging Face and block it if antitrust violations show up, warning that control of the largest AI model platform could let Nvidia favor its own products and chips.",
+    ],
+    sources: [
+      { name: "AI Podium — AI News Top 10, 22 December 2026", url: "https://ai-podium.com/ai-news-top-10-22-december-2026/" },
+      { name: "Jadid — Tuesday, December 22, 2026", url: "https://jadid.dev/digests/ai-news-2026-12-22/" },
+      { name: "Dev News Digest — 22 Dec 2026", url: "http://dev.to/magnus_ferm/dev-news-digest-22-dec-2026-0600-594n" },
+      { name: "KIMKJ — AI Daily Briefing 2026-12-22", url: "https://kimkj.com/en/ai-board-en/?mod=document&uid=25796" },
+    ],
+  },
+  {
     date: "December 19, 2026",
     isoDate: "2026-12-19",
     title: "Anthropic will block pretraining help in its next Opus, Google ships cheaper Gemini Helium, and DeepMind's interpretability chief quits",
