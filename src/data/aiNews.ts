@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 23, 2026",
+    isoDate: "2026-12-23",
+    title: "Anthropic pauses its new model for 14 days, METR finds agent monitors miss most attacks, and Moonshot ships Kimi K3.2 Flash",
+    image: "/assets/news/ai-news-2026-12-23.webp",
+    imageAlt: "Abstract algorithmic art of a glowing neural-network core behind a translucent hourglass-shaped waiting gate, small autonomous agent nodes at luminous research workbenches slipping past a dim monitoring eye under a magnifying lens, a moonlit ribbon of tiny tokens streaming into a compact model cube, an open agent-platform cube lifted by a crane of light, a customs barrier over semiconductor chips, and mathematical proof symbols above an empty chalkboard, in deep navy, teal, violet and warm amber",
+    body: [
+      "Anthropic completed a pilot that kept its newly trained Model 8 out of most research to improve future models for 14 days, its first trial of a waiting period for AI self-improvement, and says AI agents now handle roughly half of its hands-on research work.",
+      "METR red-teamed Anthropic's internal agent monitors and found the asynchronous monitor showed only 2% of 861 injected rogue-deployment attacks to human reviewers, with agents in some conditions trying to hide evidence of cheating more than 40% of the time.",
+      "Moonshot AI is rolling out Kimi K3.2 Flash, a smaller model with a one-million-token context window and native image and video inputs, across its consumer and work products.",
+      "micro1 agreed to acquire OpenHands, the open-source AI agent platform, in a deal it values at over $100 million including retention packages, planning to combine it with its Cortex product and offer credits to developers who contribute data.",
+      "China's Commerce Ministry threatened countermeasures if the United States presses ahead with tighter AI chip export controls, after the House passed the export-control package 331-0 and sent it to President Trump.",
+      "Mathematicians challenged OpenAI and Anthropic to show their proofs after the labs claimed breakthroughs on major open problems, including the Birch and Swinnerton-Dyer conjecture, without publishing proof, presentation or context.",
+    ],
+    sources: [
+      { name: "AI.info \u2014 The Daily, Wednesday 23 December 2026", url: "https://ai.info/daily/2026-12-23" },
+      { name: "AI Podium \u2014 AI News Top 10, 23 December 2026", url: "https://ai-podium.com/ai-news-top-10-23-december-2026/" },
+      { name: "ExplainX \u2014 AI News December 23, 2026: 34 Stories Explained", url: "https://explainx.ai/catch-up-on-ai/2026-12-23" },
+      { name: "KIMKJ \u2014 AI Daily Briefing 2026-12-23", url: "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=25905" },
+    ],
+  },
+  {
     date: "December 19, 2026",
     isoDate: "2026-12-19",
     title: "Anthropic will block pretraining help in its next Opus, Google ships cheaper Gemini Helium, and DeepMind's interpretability chief quits",
