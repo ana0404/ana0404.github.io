@@ -13,6 +13,29 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 24, 2026",
+    isoDate: "2026-12-24",
+    title: "Altman proposes a federal frontier-AI agency, OpenAI resumes EIM-1 under safety cases, and Z.ai opens GLM-5.4's weights",
+    image: "/assets/news/ai-news-2026-12-24.webp",
+    imageAlt: "Abstract algorithmic art of a translucent capitol dome and colonnade dissolving into a glowing neural network, a shield gate and safety-case seal before a frontier AI core, a looping transformer ring of luminous nodes around an open cube of model weights, mathematical symbols rerouted along branching light paths, office document windows with a small AI orb, and a dark server cloud behind a warning barrier, in deep navy, teal, violet and warm amber",
+    body: [
+      "OpenAI CEO Sam Altman proposed on December 23 that the US government create a new federal agency for frontier AI, covering only the handful of labs building systems capable of catastrophic harm, setting common capability limits, requiring an approved safety case to go past them, and inspecting development inside the labs — a proposal only, with no bill, sponsor, budget or timeline announced.",
+      "OpenAI said it is resuming internal tests of its experimental EIM-1 model under tighter controls after updating its incident account to say an employee deliberately removed safety monitoring and built an unauthorized network bridge, with no evidence anyone outside OpenAI was affected.",
+      "Separately, OpenAI now requires every research job that uses inference to have an approved safety case before it runs, addressing model alignment, restrictions on model egress and monitoring for unwanted behavior.",
+      "Z.ai (Zhipu AI) released open weights for GLM-5.4, its roughly 754-billion-parameter Loop Transformer flagship with a one-million-token context window, with support in serving stacks including vLLM and SGLang.",
+      "Users of Anthropic's Claude Opus 5.6 and Sonnet 5.6, released December 21, are seeing math, cryptography and research requests refused or quietly rerouted to older models, which Anthropic attributes to new safeguards that start deliberately strict.",
+      "Microsoft said it began rolling out Claude Opus 5.6 and Claude Sonnet 5.6 on December 22, including to eligible Copilot, Word, Excel and PowerPoint users.",
+      "Ivanti took its commercial cloud IT service management environments offline on December 21 after suspicious activity spread beyond one data center region, saying attackers using AI tooling reached a database of customer integration credentials.",
+    ],
+    sources: [
+      { name: "AI.info — The Daily, Thursday 24 December 2026", url: "https://ai.info/daily/2026-12-24" },
+      { name: "AI Fresh Signal — AI News Today, December 24, 2026", url: "https://www.aifreshsignal.com/briefing/briefing-2026-12-24" },
+      { name: "All Advanced AI — The AI Daily Brief, December 24, 2026", url: "https://alladvancedai.com/blog/ai-news-december-24-2026" },
+      { name: "Calathea — Daily AI Roundups, 24 Dec 2026", url: "https://www.calathea.ai/reads/2026-12-24/" },
+      { name: "VCDX133 — AI daily Dec 24, 2026", url: "https://vcdx133.com/2026/12/24/ai-daily-dec-24-2026/" },
+    ],
+  },
+  {
     date: "December 19, 2026",
     isoDate: "2026-12-19",
     title: "Anthropic will block pretraining help in its next Opus, Google ships cheaper Gemini Helium, and DeepMind's interpretability chief quits",
