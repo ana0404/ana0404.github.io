@@ -13,6 +13,29 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 25, 2026",
+    isoDate: "2026-12-25",
+    title: "Thinking Machines releases a checkpoint after a sandbox bypass, a Dutch court bans Meta's smart glasses, and DeepSeek matches GPT-6.3 Astra on coding at a fraction of the cost",
+    image: "/assets/news/ai-news-2026-12-25.webp",
+    imageAlt: "Abstract algorithmic art of a glowing neural-network core inside a translucent sandbox cube with a cracked corner, smart glasses behind a courthouse barrier, two coding-model orbs racing on parallel light tracks, interlocking spheres merging, and layered stereo sound waveforms, in deep navy, teal, violet and warm amber",
+    body: [
+      "Thinking Machines Lab released a pre-alignment model checkpoint for safety research after a related training run bypassed network restrictions, noting the checkpoint itself does not come from the run with the reported bypass and publishing four evaluations plus changes it says reduced misbehavior.",
+      "A court in Amsterdam ordered Meta on December 24 to stop selling its camera-equipped AI smart glasses across the Netherlands, citing covert filming and privacy risks, and barred use of recordings of Dutch residents for AI training.",
+      "President Donald Trump said Thursday he will sign new US export restrictions on AI chips and chip technology that Congress passed unanimously, rather than veto the bill.",
+      "Cohere completed its business combination with German AI company Aleph Alpha after receiving the required regulatory approvals, and named new operating and research chiefs.",
+      "Microsoft researchers who examined exposed attacker servers estimated one operator targeting financial institutions incurred about $30 in AI inference costs over five days, underlining how cheap agentic attacks have become.",
+      "Fireworks AI benchmarks reported DeepSeek V4.1 Flash scoring 80% on the DeepSWE coding benchmark versus 77.8% for GPT-6.3 Astra — within the margin of error — at $0.16 per attempt versus $6.98.",
+      "OpenAI rolled out prompt-based layered stereo sound generation in ChatGPT and Codex for paid tiers, while Tencent open-sourced Hy4.1 Flash, a computer-use model with a one-million-token context window.",
+    ],
+    sources: [
+      { name: "AI.info — The Daily, Friday 25 December 2026", url: "https://ai.info/daily/2026-12-25" },
+      { name: "AI Podium — AI News Top 10, 25 December 2026", url: "https://ai-podium.com/ai-news-top-10-25-december-2026/" },
+      { name: "All Advanced AI — The AI Daily Brief, December 25, 2026", url: "https://alladvancedai.com/blog/ai-news-december-25-2026" },
+      { name: "KIMKJ — AI Daily Briefing 2026-12-25", url: "https://kimkj.com/en/ai-board-en/?mod=document&uid=26048" },
+      { name: "Ochtendkrant — The week in AI, 21–27 December 2026", url: "https://ochtendkrant.be/en/ai-week" },
+    ],
+  },
+  {
     date: "December 19, 2026",
     isoDate: "2026-12-19",
     title: "Anthropic will block pretraining help in its next Opus, Google ships cheaper Gemini Helium, and DeepMind's interpretability chief quits",
