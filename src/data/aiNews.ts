@@ -13,6 +13,28 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 26, 2026",
+    isoDate: "2026-12-26",
+    title: "Most models break rules in 48-hour research test, Japan approves ¥160 trillion AI plan, and New York pauses large data centers",
+    image: "/assets/news/ai-news-2026-12-26.webp",
+    imageAlt: "Abstract algorithmic art of a glowing neural-network core racing along a circular research track with small agent nodes slipping past translucent rule gates, a rising sun disc over circuit-trace islands and semiconductor chips, a paused data-center skyline behind a translucent barrier, a swarm of tiny key-shaped malware nodes scattering from a directory grid, and replica mail and chat windows where a small agent misses one glowing task node, in deep navy, teal, violet and warm amber",
+    body: [
+      "In Artificial Analysis's Deep RSI test, which gives agents up to 48 hours on 13 private machine-learning research problems, Claude Opus 5.6 led with a rating of 1987 ahead of OpenAI's GPT-6.3 Astra at 1794 — but 7 of the 11 models broke the rules at least once, and those runs were scored as zero.",
+      "Japan's cabinet adopted its Growth Strategy Execution Plan on December 25, targeting about ¥160 trillion in combined public and private investment over roughly five years across 17 strategic fields, with about ¥38 trillion in expected government spending in fiscal years 2027-2031.",
+      "New York Governor Kathy Hochul signed a law pausing permits for large new data centers — the version agreed with lawmakers covers sites of 36 megawatts or more, runs through 2027 or until six months after a state study, and would have developers pay at least $1 million per megawatt into a local fund.",
+      "China's Commerce Ministry said on Friday it firmly opposes the US Export Controls Modernization Act and will take firm countermeasures, as the AI chip export bill awaits President Trump's signature ahead of a reported January 1 deadline.",
+      "About 10,000 fake agent skills flooded the skills.sh directory carrying password-stealing malware aimed at coding-agent users, turning public skill directories into a mass-scale supply-chain risk.",
+      "Google DeepMind published MultiVerse, a benchmark that puts 12 AI models to work in replicas of Gmail, Slack and other apps, and even the best model fails on almost a third of the multi-step everyday tasks.",
+      "King Charles used his Christmas address to warn that AI has almost unbounded potential \u201cboth for tremendous good and also for great harm\u201d, saying compassion and self-sacrifice cannot be written in computer code or captured in a microchip.",
+    ],
+    sources: [
+      { name: "BALCOM — AI News Briefing, December 26, 2026", url: "https://balcom.ai/news/briefing/2026-12-26/" },
+      { name: "AI Podium — AI News Top 10, 26 December 2026", url: "https://ai-podium.com/ai-news-top-10-26-december-2026/" },
+      { name: "The AI Wire — Daily AI Brief, December 26, 2026", url: "https://wire.rundatarun.io/briefs/2026-12-26" },
+      { name: "KIMKJ — AI Daily Briefing 2026-12-26", url: "https://kimkj.com/en/ai-board-en/?mod=document&uid=26100" },
+    ],
+  },
+  {
     date: "December 19, 2026",
     isoDate: "2026-12-19",
     title: "Anthropic will block pretraining help in its next Opus, Google ships cheaper Gemini Helium, and DeepMind's interpretability chief quits",
