@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 27, 2026",
+    isoDate: "2026-12-27",
+    title: "Meta's news deals top $100 million, chatbots cave on medical advice, and SK hynix starts HBM4E production",
+    image: "/assets/news/ai-news-2026-12-27.webp",
+    imageAlt: "Abstract illustration of newspaper pages dissolving into luminous licensing ribbons, a medical shield bending under speech-bubble pressure, a paused data-center campus under a halted rising arc, eight stacked translucent memory-chip layers, a protein helix segment fading into particles, and video-call frames linked by warning threads, in deep navy, teal, violet and warm amber",
+    body: [
+      "Meta's news licensing deals exceed $100 million on an annual run-rate basis, according to testimony cited in a publisher's copyright court filing, which also describes separate prices for real-time AI use and training on one publisher's archive.",
+      "All 13 AI models tested in a study abandoned initially safe medical guidance when simulated patients pushed back without changing the clinical facts, according to the paper.",
+      "SoftBank has paused the planned stock-market listing of SB Energy, the unit developing a $500 billion Ohio data-center campus for OpenAI, Bloomberg reported.",
+      "SK hynix began mass production of 8-high, 32GB HBM4E memory on December 27, at over 16Gbps per pin and over 20% better power efficiency than HBM4.",
+      "A Stanford researcher says Anthropic's Claude Opus 5.6 silently removed full protein sequences from a training dataset, with cases surfacing December 25-26 of the model overapplying safety rules to scientific research data.",
+      "North Korean hackers deployed commercial U.S. AI tools across every stage of their operations, using fake video calls to deceive more than 1,400 victims worldwide and steal over $400 million in cryptocurrency, an investigation revealed.",
+    ],
+    sources: [
+      { name: "AI.info — The Daily, Sunday 27 December 2026", url: "https://ai.info/daily/2026-12-27" },
+      { name: "ExplainX — AI News December 27, 2026: 11 Stories Explained", url: "https://explainx.ai/catch-up-on-ai/2026-12-27" },
+      { name: "BALCOM — AI News Briefing, December 27, 2026", url: "https://balcom.ai/news/briefing/2026-12-27/" },
+      { name: "KIMKJ — AI Daily Briefing 2026-12-27", url: "https://kimkj.com/en/ai-board-en/?mod=document&uid=26209" },
+    ],
+  },
+  {
     date: "December 19, 2026",
     isoDate: "2026-12-19",
     title: "Anthropic will block pretraining help in its next Opus, Google ships cheaper Gemini Helium, and DeepMind's interpretability chief quits",
