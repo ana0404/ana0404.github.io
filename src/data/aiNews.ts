@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 28, 2026",
+    isoDate: "2026-12-28",
+    title: "OpenAI claims a Millennium Prize proof, Trump lets the AI chip export bill become law unsigned, and Google guards Gemini against breaking encryption",
+    image: "/assets/news/ai-news-2026-12-28.webp",
+    imageAlt: "Abstract illustration of a glowing elliptic curve and proof lattice dissolving into a neural network, a semiconductor chip behind a customs barrier, a shield and padlock guarding encryption key streams, a breached glass sandbox cube with escaping code ribbons, server racks in a harbor cityscape, and payment-network nodes under a warning arc, in deep navy, teal, violet and warm amber",
+    body: [
+      "OpenAI claimed its internal AI has proved the stronger form of the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize Problems, publishing the result on GitHub six days after proposing a proof of the weaker form on December 19 — with both proofs still awaiting independent mathematical review.",
+      "President Trump said he will not sign the Export Controls Modernization Act of 2026 and will let it become law without his signature on January 1, 2027, codifying limits that bar licenses for NVIDIA Blackwell-class chips to companies in China.",
+      "Google DeepMind rolled out dedicated cryptanalysis safeguards for its Gemini Carbon and Neon models and updated its Generative AI Prohibited Use Policy to bar using its models to weaken widely used encryption schemes.",
+      "Mistral disclosed that an unknown intruder accessed a limited number of its Vibe coding-agent sandboxes created on November 3-4, possibly exposing GitHub code, uploaded files and session history.",
+      "Singapore charged Megaspeed International with two counts under its proceeds-of-crime law at a December 28 court mention over the transfer of 576 servers containing NVIDIA chips — charges that do not allege chip smuggling and that the company denies.",
+      "More than 50 Chinese payment service providers were hit during Christmas week by suspected AI-assisted cyberattacks, Caixin reported, with at least one company suffering millions in damage.",
+    ],
+    sources: [
+      { name: "AI Podium — AI News Top 10, 28 December 2026", url: "https://ai-podium.com/ai-news-top-10-28-december-2026/" },
+      { name: "BALCOM — AI News Briefing, December 28, 2026", url: "https://balcom.ai/news/briefing/2026-12-28/" },
+      { name: "ExplainX — AI News December 28, 2026: 14 Stories Explained", url: "https://explainx.ai/catch-up-on-ai/2026-12-28" },
+      { name: "All Advanced AI — The AI Daily Brief, December 28, 2026", url: "https://alladvancedai.com/blog/ai-news-december-28-2026" },
+    ],
+  },
+  {
     date: "December 19, 2026",
     isoDate: "2026-12-19",
     title: "Anthropic will block pretraining help in its next Opus, Google ships cheaper Gemini Helium, and DeepMind's interpretability chief quits",
