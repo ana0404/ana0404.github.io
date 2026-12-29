@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 29, 2026",
+    isoDate: "2026-12-29",
+    title: "SpaceX moves to acquire xAI, AWS runs Codex as a managed Bedrock agent, and Anthropic pulls Claude's device check",
+    image: "/assets/news/ai-news-2026-12-29.webp",
+    imageAlt: "Abstract algorithmic art of an orbital rocket arc merging with a glowing neural-network constellation, a cloud-shaped managed agent loop orbiting a translucent code terminal, an open book of model weights beside a magnifying lens over a government building, a laptop device-inspection shield dissolving into particles, a film frame emitting synchronized sound waveforms, and a legislative scroll with circuit traces, in deep navy, teal, violet and warm amber",
+    body: [
+      "SpaceX is acquiring xAI in the largest M&A deal on record according to LSEG data, valuing SpaceX at $1 trillion and xAI at $250 billion, with xAI holders receiving 0.1433 SpaceX shares per xAI share.",
+      "AWS previewed Bedrock Managed Agents for OpenAI, which runs OpenAI's Codex agent loop as a managed, stateful Bedrock service while tool execution stays on compute the customer controls.",
+      "Anthropic said a device check in Claude Desktop ran from December 15 to 27, collecting identifiers such as serial numbers and hardware details on fewer than 10% of Free, Pro, Max and Ultra accounts to catch account resellers, and that it has been removed with the data being deleted.",
+      "Hugging Face CEO Clément Delangue publicly opposed Senator Elizabeth Warren's call for a Justice Department review of NVIDIA's $12.93 billion acquisition of Hugging Face, arguing that delays would hurt open-source AI.",
+      "Sand.ai published the weights of MAGI 2, a large video model that generates video and sound together from words or a picture and that Artificial Analysis ranks seventh at turning a picture into video.",
+      "China's draft AI law, comprising 81 articles, went to the National People's Congress Standing Committee for a first reading.",
+    ],
+    sources: [
+      { name: "AI Briefing — Tuesday, December 29, 2026", url: "https://aibriefing.dev/2026-12-29/" },
+      { name: "BALCOM — AI News Briefing, December 29, 2026", url: "https://balcom.ai/news/briefing/2026-12-29/" },
+      { name: "AI.info — The Daily, Tuesday 29 December 2026", url: "https://ai.info/daily/2026-12-29" },
+      { name: "AI Daily Briefing 2026-12-29", url: "https://kimkj.com/en/ai-board-en/?mod=document&uid=26430" },
+    ],
+  },
+  {
     date: "December 19, 2026",
     isoDate: "2026-12-19",
     title: "Anthropic will block pretraining help in its next Opus, Google ships cheaper Gemini Helium, and DeepMind's interpretability chief quits",
