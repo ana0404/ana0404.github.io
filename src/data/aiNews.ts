@@ -13,6 +13,28 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 30, 2026",
+    isoDate: "2026-12-30",
+    title: "Google confirms Gemini 4 code theft, five AI CEOs head to Congress, and Oracle lines up billions for OpenAI chips",
+    image: "/assets/news/ai-news-2026-12-30.webp",
+    imageAlt: "Abstract illustration of a glowing neural-network core behind a breached translucent vault door with code tokens escaping, five podiums before a colonnade dissolving into circuit traces, a semiconductor chip with ribbons of light looping between two towers, an open cube of light cracking a digital padlock, and a game controller dissolving into training-data particles, in deep navy, teal, violet and warm amber",
+    body: [
+      "Google confirmed on December 29 that an attacker used a compromised employee credential to enter an isolated cloud test environment on December 24 and 25 and copy code for its Gemini 4 Hydrogen and Carbon models, while saying Gemini services are running normally.",
+      "Anthropic apologized for the undocumented ‘Umber Finch’ device-scanning module in Claude Desktop, said it has removed the test and will delete the collected data, and said similar code will come out of its Android and iOS apps.",
+      "Five AI chief executives — Elon Musk of SpaceX, Mark Zuckerberg of Meta, Sam Altman of OpenAI, Dario Amodei of Anthropic and Sundar Pichai of Google — are set to testify together on AI safety before the House Energy and Commerce Committee on February 9, 2027.",
+      "Oracle has reportedly arranged up to $15.7 billion in financing from Broadcom to buy OpenAI’s custom Jalapeño data-center chips and lease them back to OpenAI, according to The Information.",
+      "An MIT-licensed open-weight DeepSeek model placed first on an autonomous penetration-testing benchmark with a score of 33 out of 100 and a break-in costing 23 cents in compute, after 13 frontier models refused the task.",
+      "Sony is facing player backlash after its updated global PlayStation policy, effective September 29, 2026, allows personal information to be used to train AI models without a specific opt-out.",
+    ],
+    sources: [
+      { name: "IntelligenceJet — AI News December 30, 2026: Gemini Code Theft, AI CEOs in Congress, Oracle and OpenAI Chips", url: "https://intelligencejet.com/articles/ai-news/ai-news-december-30-2026-gemini-code-theft-ai-ceos-congress-oracle-openai-chips/" },
+      { name: "AI Morning Brief — AI news, Wednesday, 30 December 2026", url: "https://www.aimorningbrief.dev/brief/2026-12-30" },
+      { name: "AI Briefing — Wednesday, December 30, 2026", url: "https://aibriefing.dev/2026-12-30/" },
+      { name: "AI Podium — AI News Top 10, 30 December 2026", url: "https://ai-podium.com/ai-news-top-10-30-december-2026/" },
+      { name: "Kim Kyung-jin AI Institute — AI Daily Briefing 2026-12-30", url: "https://kimkj.com/en/ai-board-en/?mod=document&uid=26535" },
+    ],
+  },
+  {
     date: "December 19, 2026",
     isoDate: "2026-12-19",
     title: "Anthropic will block pretraining help in its next Opus, Google ships cheaper Gemini Helium, and DeepMind's interpretability chief quits",
