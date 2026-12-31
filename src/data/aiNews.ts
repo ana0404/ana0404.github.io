@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "December 31, 2026",
+    isoDate: "2026-12-31",
+    title: "SpaceX reportedly trained Grok on Claude, Alibaba ships Qwen-Image-3.5 and Qwen-Audio-4, and Xiaomi's robot brain works a 20-hour shift",
+    image: "/assets/news/ai-news-2026-12-31.webp",
+    imageAlt: "Abstract illustration of two glowing neural-network orbs exchanging a ribbon of distilled tokens across a closing gate, a translucent shield repelling probing intrusion threads, an image frame staying consistent through a chain of edits beside voice waveforms, two factory robot arms folding glowing boxes along a conveyor, a semiconductor fab silhouette, and a small home humanoid robot stepping through a warmly lit doorway, in deep navy, teal, violet and warm amber",
+    body: [
+      "The New York Times reported on December 30 that SpaceX engineers used Anthropic's Claude models for more than a year to help train Grok through distillation — a practice Anthropic's terms prohibit — before SpaceX's access to Claude was cut in November.",
+      "Anthropic detected and blocked intrusion attempts made around the time of Google's Christmas breach, with no source code, customer data or model weights compromised, and Dario Amodei says security will be Anthropic's top priority in 2027 even if it slows model releases.",
+      "Alibaba shipped Qwen-Image-3.5, which it says keeps pixel-level consistency across more than 100 consecutive edits, alongside the Qwen-Audio-4 speech family of text-to-speech, speech-recognition and live models.",
+      "Xiaomi's Xiaomi-Robotics-2 generalist robot foundation model powered two factory robots through a continuous 20-hour shift in which they folded 3,294 boxes.",
+      "OpenAI hardware vice president Richard Ho would not rule out OpenAI building its own chip fabrication plant, telling Semafor the company is keeping the option open.",
+      "1X began delivering its first NEO home humanoid robots, though only to friends and family of the company in the San Francisco Bay Area for now.",
+    ],
+    sources: [
+      { name: "IntelligenceJet — AI News December 31, 2026", url: "https://intelligencejet.com/articles/ai-news/ai-news-december-31-2026-spacex-claude-grok-distillation-qwen-image-3-5-xiaomi-robotics-2/" },
+      { name: "AI Briefing — Thursday, December 31, 2026", url: "https://aibriefing.dev/2026-12-31/" },
+      { name: "ExplainX — AI News December 31, 2026: 12 Stories Explained", url: "https://explainx.ai/catch-up-on-ai/2026-12-31" },
+      { name: "Medium — Daily AI News Today, Dec 31", url: "https://medium.com/@abdulhadijunaidahmedkhan/daily-ai-news-today-dec-31-the-receipts-dont-match-the-pitch-ca04e1255e0f" },
+    ],
+  },
+  {
     date: "December 19, 2026",
     isoDate: "2026-12-19",
     title: "Anthropic will block pretraining help in its next Opus, Google ships cheaper Gemini Helium, and DeepMind's interpretability chief quits",
