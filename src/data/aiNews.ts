@@ -13,6 +13,27 @@ export interface AINewsEntry {
 
 export const AI_NEWS_ENTRIES: AINewsEntry[] = [
   {
+    date: "January 1, 2027",
+    isoDate: "2027-01-01",
+    title: "New York's RAISE Act takes effect, Grok 5 enters beta, and Gemini Flash API prices double",
+    image: "/assets/news/ai-news-2027-01-01.webp",
+    imageAlt: "Abstract illustration of a courthouse colonnade and a 72-hour clock ring dissolving into a glowing neural network, a rocket-shaped AI core launching a beta orb into orbit, translucent chat-title cards drifting toward a fraud-detection shield, a rising price graph of light tokens, a desktop code window leaking diff lines past a switched-off privacy toggle, and a data center covering its own power lines, in deep navy, teal, violet and warm amber",
+    body: [
+      "New York's RAISE Act took effect on January 1, 2027, requiring frontier AI developers to report critical safety incidents within 72 hours, and a similar Illinois law took effect the same day.",
+      "SpaceX Super Intelligence, the AI unit formerly known as xAI, opened the Grok 5 beta on December 31 for Ultra subscribers and invited testers, positioning it for coding, engineering and knowledge work, with a reported Artificial Analysis index score of 60 against 65 for Claude Opus 5.6.",
+      "Anthropic disclosed on January 1 that it unintentionally sent Claude chat, project and artifact titles to Sift, a vendor it uses to detect fake accounts and fraud, from June 2024 to December 2026.",
+      "Google doubled paid Gemini 3.8 Flash and 3.6 Flash API rates on January 1 as introductory pricing ended — input from $0.75 to $1.50 per million tokens and output from $3.75 to $7.50 — while Microsoft raised its Copilot Credit Capacity Pack from $200 to $250.",
+      "OpenAI's desktop app uploaded local code diffs even after users turned off analytics and training; OpenAI confirmed the bug and disabled the feature.",
+      "Ohio Governor Mike DeWine signed HB 176 on December 31, cutting the data-center sales tax break to 50%, barring officials from signing NDAs, and requiring large data centers to cover their own power costs.",
+    ],
+    sources: [
+      { name: "AIFreshSignal — AI News Today, January 1, 2027", url: "https://www.aifreshsignal.com/briefing/briefing-2027-01-01" },
+      { name: "Jadid — Friday, January 1, 2027", url: "https://jadid.dev/digests/ai-news-2027-01-01/" },
+      { name: "ExplainX — AI News January 1, 2027: 6 Stories Explained", url: "https://explainx.ai/catch-up-on-ai/2027-01-01" },
+      { name: "Mike's AI Lab — General AI News, January 1, 2027", url: "https://library.mikesailab.com/news/ai-news/ai-news/january-2027/2027-01-01/" },
+    ],
+  },
+  {
     date: "December 19, 2026",
     isoDate: "2026-12-19",
     title: "Anthropic will block pretraining help in its next Opus, Google ships cheaper Gemini Helium, and DeepMind's interpretability chief quits",
